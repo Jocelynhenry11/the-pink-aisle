@@ -187,7 +187,7 @@ const A=[
  ["The swingy bob","Sleek, shiny and full of movement, ready for your wig brand. Made with AI.",'AI character video','hbob',1,'#ff8fb3'],
  ["Vacation boho braids","Braids with bounce, ready for your braiding hair or salon. Made with AI.",'AI character video','hbraids',1,'#fff'],
  ["Copper has a personality","A bright color moment, ready for your hair brand. Made with AI.",'AI character video','hcopper',1,'#ff8fb3']]},
-{id:'beauty',name:"Beauty and skincare",wall:'#ffd3df',say:'Gloss, glow and skincare demos.',items:[
+{id:'beauty',name:"Beauty and skincare",wall:'#ffd3df',say:'Gloss, glow, nails and skincare demos.',items:[
  ['Glow serum ad','A dewy-skin skincare ad, ready for your serum. Made with AI.','AI UGC video','serum',1,'#ff8fb3'],
  ['Gloss is the moment','A sample makeup ad featuring Fenty Beauty Gloss Bomb. Concept work made with AI: not sponsored by or made with Fenty Beauty.','AI character video','gloss',1,'#fff'],
  ['Skincare in one step','A sample ad featuring the Beauty of Joseon Dayscreen Moisturizer SPF 30. Concept work made with AI: not sponsored by or made with the brand.','AI character video','skin',1,'#ff8fb3'],
@@ -195,7 +195,8 @@ const A=[
  ['Skincare texture','A close-up swatch and smooth-in, ready for your cream or serum. Made with AI.','AI UGC video','hcream',1,'#ff8fb3'],
  ["Soft glam in one minute","A makeup look that shows how Nia can wear your lashes, lip or palette. Made with AI.",'AI character video','glamknit',1,'#ff8fb3'],
  ["Pink lip oil moment","A sample ad featuring the e.l.f. Glow Reviver Lip Oil. Concept work, not sponsored. Made with AI.",'AI character video','lipoil',1,'#fff'],
- ["Morning SPF routine","A longer sample ad featuring the Beauty of Joseon Dayscreen. Concept work, not sponsored. Made with AI.",'AI character video','spf',1,'#ff8fb3']]},
+ ["Morning SPF routine","A longer sample ad featuring the Beauty of Joseon Dayscreen. Concept work, not sponsored. Made with AI.",'AI character video','spf',1,'#ff8fb3'],
+ ["Blue flower nail set","A hands-only nail video with a mirror flip, based on a real nail set. Concept work, not sponsored. Made with AI.",'AI UGC video','nails',1,'#fff']]},
 {id:'fashion',name:"Fashion",wall:'#ff8fb3',say:'Try-ons, outfit checks and cozy shoes.',items:[
  ['Green velvet try-on','Holiday party styling that shows how Nia can model your collection. Made with AI.','AI character video','tryon',1,'#fff'],
  ['New Year sequins','A gold party look that shows how Nia can model your pieces. Made with AI.','AI character video','sequin',1,'#ffd964'],
@@ -257,7 +258,7 @@ const P=[{app:'Beauty',ic:'cam',c:'#ffd964',go:['0,4', '0,5', '0,6', '1,0', '1,1
 {app:'AI magic',ic:'star',c:'#c8103e',go:['6,2', '2,4', '6,3', '6,4', '6,5', '6,6', '4,3', '6,7']},
 {app:'My picks',ic:'heart',c:'#4b0b22',go:['7,0', '7,1', '7,2', '7,3', '7,4', '7,5']}];
 const cap=new Set(['lipoil','spf','hbob','hbraids','hcopper','jacket','glamknit','wrapdress','bomber','candles','boots','heels','velvet','hoops','lblue','lpink','lcamel','silver','cozy','bag', 'jwpei', 'gloss', 'ugg', 'fossil', 'skin', 'fryer', 'templates', 'howto', 'welcome', 'layered', 'burgundy', 'hair', 'tryon', 'sequin', 'outfitcheck', 'vdate', 'vunbox', 'vgifts', 'serum', 'brush', 'perfume', 'morning']);
-const real=new Set(['gloss','skin','lipoil','spf','ugg','bag','jwpei','fossil','hunbox']),smp=i=>real.has(i[3])?'<span class="smp">Sample ad</span>':'';
+const real=new Set(['gloss','skin','lipoil','spf','ugg','bag','jwpei','fossil','hunbox','nails']),smp=i=>real.has(i[3])?'<span class="smp">Sample ad</span>':'';
 const V=[['AI UGC video','Unboxings, try-ons, hair, beauty and product demos'],['AI character video','Meet Nia, or a character for your brand'],['AI product images','Packaging, product and lifestyle shots'],['Affiliate campaign','Pins, picks and gift guides'],['Digital product design','Templates, workbooks and guides']];
 const isPic=i=>typeof i[3]=='string';
 const art=i=>`<div class="art" style="--b:${i[5]}">${isPic(i)?`<img src="m/${i[3]}.jpg" alt="" loading="lazy">`:svg(i[4])}</div>`;
