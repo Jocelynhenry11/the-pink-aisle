@@ -79,6 +79,7 @@ nav b{font:400 25px Caprasimo,Georgia,serif;margin-right:auto}nav a{text-decorat
 .svc b{display:block;font-size:18px;line-height:1.2}.svc small{font-size:14px}
 .svc i{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--blush);font:800 23px Figtree}
 .svc [aria-pressed=true]{background:var(--butter)}.svc [aria-pressed=true] i{background:var(--wine);color:#fff}
+.gets{margin-top:26px;max-width:64ch;font-size:18px;line-height:1.5}.gets b{color:var(--butter)}
 .ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 30px}.ask button{display:flex;align-items:center;gap:12px;padding:6px 22px 6px 6px;border-radius:99px;background:var(--butter);color:var(--wine);font-weight:800;text-align:left}.ask img{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:50% 14%}
 .start{background:var(--cream);padding-top:76px}
 .sig{white-space:nowrap}.owner{background:var(--blush);padding:70px var(--pad) 76px;scroll-margin-top:50px}.owner>div{max-width:var(--mid);margin:auto;display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:56px;align-items:center}
@@ -149,7 +150,7 @@ input,select,textarea{width:100%;min-height:48px;padding:10px 14px;border:2px so
 <div><dt>Engagements</dt><dd>3.2K</dd><p>Up 119%</p></div>
 <div><dt>Saves</dt><dd>549</dd><p>Up 93%</p></div></dl>
 <p class="src">Pinterest Analytics, Nov 17 to Dec 17, 2026. Growth is compared with the 31 days before.</p><div class="acts"><a class="btn" href="https://pin.it/6vD3LISDM" target="_blank" rel="noopener">See my Pinterest</a><button class="btn two" data-order>Get your product pinned</button></div></div></section>
-<section class="menu" id="services"><div><div class="ask"><h2>What can I make for you?</h2><button data-i="6,1"><img src="m/howto.jpg" alt=""><span>Let Nia explain how it works</span></button></div><div class="svc" id="svc"></div></div></section>
+<section class="menu" id="services"><div><div class="ask"><h2>What can I make for you?</h2><button data-i="6,1"><img src="m/howto.jpg" alt=""><span>Let Nia explain how it works</span></button></div><div class="svc" id="svc"></div><p class="gets"><b>What you get:</b> a custom quote for every project, with your turnaround time, revisions and usage rights in writing before we start.</p></div></section>
 </main>
 <footer><p class="reach">Book me: <a href="mailto:jhenryprofessionalservices@gmail.com">jhenryprofessionalservices@gmail.com</a></p><p>Find me on <a href="https://www.tiktok.com/@janichole" target="_blank" rel="noopener">TikTok @janichole</a>, <a href="https://pin.it/6vD3LISDM" target="_blank" rel="noopener">Pinterest</a> and <a href="https://linktr.ee/jajaspicks" target="_blank" rel="noopener">Linktree</a>.</p><p>As an Amazon Associate I earn from qualifying purchases. AI-made work is labeled.</p></footer>
 <button class="bag" id="bagb" data-order hidden>My collab bag<span id="n">0</span></button>
@@ -233,7 +234,7 @@ const A=[
 {id:'custom',name:"Characters and brand worlds",wall:'#ff8fb3',say:'Custom characters, sets and packaging, made for one brand.',items:[
  ['Nia says hello','The welcome call from the front of the shop. Made with AI.','AI character video','welcome',1,'#fff'],
  ['How to work with me','Nia walks you through a collab. Made with AI.','AI character video','howto',1,'#ffd964'],
- ['Coach Nia: move with me','My wellness character Nia, demonstrating a workout in a branded studio. The BetterMe name on the wall is concept work, not sponsored. Made with AI.','AI character video','bridge',1,'#fff'],
+ ['Coach Nia: move with me','My wellness coach Nia, demonstrating a workout in her studio. I created her and this video for BetterMe, my own wellness app. Made with AI.','AI character video','bridge',1,'#fff'],
  ['Coach Nia: smoothie time','The same character in a lifestyle kitchen scene.','AI character video','nia2',0,'#ffd964'],
  ['Dreamy studio set','A glam set design for launches, livestreams and event promos.','Brand visuals','studio',0,'#fff'],
  ['Velvet gift box','Luxury packaging visualized before a single box is made.','AI product images','giftbox',0,'#ffd964'],
@@ -256,7 +257,7 @@ const P=[{app:'Beauty',ic:'cam',c:'#ffd964',go:['0,4', '0,5', '0,6', '1,0', '1,1
 {app:'AI magic',ic:'star',c:'#c8103e',go:['6,2', '2,4', '6,3', '6,4', '6,5', '6,6', '4,3', '6,7']},
 {app:'My picks',ic:'heart',c:'#4b0b22',go:['7,0', '7,1', '7,2', '7,3', '7,4', '7,5']}];
 const cap=new Set(['lipoil','spf','hbob','hbraids','hcopper','jacket','glamknit','wrapdress','bomber','candles','boots','heels','velvet','hoops','lblue','lpink','lcamel','silver','cozy','bag', 'jwpei', 'gloss', 'ugg', 'fossil', 'skin', 'fryer', 'templates', 'howto', 'welcome', 'layered', 'burgundy', 'hair', 'tryon', 'sequin', 'outfitcheck', 'vdate', 'vunbox', 'vgifts', 'serum', 'brush', 'perfume', 'morning']);
-const real=new Set(['gloss','skin','lipoil','spf','ugg','bag','jwpei','fossil','hunbox','bridge']),smp=i=>real.has(i[3])?'<span class="smp">Sample ad</span>':'';
+const real=new Set(['gloss','skin','lipoil','spf','ugg','bag','jwpei','fossil','hunbox']),smp=i=>real.has(i[3])?'<span class="smp">Sample ad</span>':'';
 const V=[['AI UGC video','Unboxings, try-ons, hair, beauty and product demos'],['AI character video','Meet Nia, or a character for your brand'],['AI product images','Packaging, product and lifestyle shots'],['Affiliate campaign','Pins, picks and gift guides'],['Digital product design','Templates, workbooks and guides']];
 const isPic=i=>typeof i[3]=='string';
 const art=i=>`<div class="art" style="--b:${i[5]}">${isPic(i)?`<img src="m/${i[3]}.jpg" alt="" loading="lazy">`:svg(i[4])}</div>`;
