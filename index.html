@@ -179,6 +179,14 @@ slip:`<path d="M5 44q3-20 21-16 9 11 28 12 7 2 5 10H8q-3 0-3-6z" fill="#9a5b3c"/
 card:`<rect x="6" y="14" width="30" height="40" rx="4" fill="#fff" transform="rotate(-9 21 34)"/><rect x="25" y="11" width="31" height="42" rx="4" fill="${W}"/><path d="M31 21h19M31 28h13" stroke="#ffd964" stroke-width="4" stroke-linecap="round"/><circle cx="44" cy="42" r="6" fill="#ff8fb3"/>`};
 const svg=k=>`<svg viewBox="0 0 64 64" aria-hidden="true">${S[k]}</svg>`;
 const A=[
+{id:'love',name:"Valentine's shop",wall:'#ffd3df',say:'Launching something for February? Picture it here.',items:[
+ ['Date night reveal','That is me, JaJa! From robe to red dress, with the bag and boots to match. An AI video of me, made for fashion and beauty brands.','AI UGC video','reveal',1,'#ff8fb3'],
+ ["Valentine's night in",'Nia keeps it cozy in a pink robe and fluffy slippers. Ready for your loungewear brand. Made with AI.','AI character video','nightin',1,'#fff'],
+ ["Valentine's gifts for her",'A products-only sample ad featuring Pacifica Strawberry Cream and The Lip Bar Perfect Pout. Concept work made with AI: not sponsored by or made with either brand.','AI UGC video','vgiftset',1,'#ffd964'],
+ ['Date night in red','A Valentine try-on for fashion and accessory brands. Made with AI.','AI character video','vdate',1,'#ff8fb3'],
+ ['The heart necklace reveal','A Valentine gift unboxing for jewelry and gift brands. Sample ad made with AI.','AI character video','vunbox',1,'#fff'],
+ ['Gifts she will actually use','A Valentine gift guide with room for your product. Made with AI.','AI character video','vgifts',1,'#ff8fb3'],
+ ["Dinner in velvet","A Valentine dinner look for dress and gift brands. Made with AI.",'AI character video','velvet',1,'#ff8fb3']]},
 {id:'hair',name:"Hair",wall:'#ffd964',say:'Wigs, braids, blowouts and hair tools.',items:[
  ['Layered wig flip','Honey highlights and lots of movement, ready for your wig brand. Made with AI.','AI character video','layered',1,'#fff'],
  ['Burgundy curls','Shake it, fluff it, go. Ready for your hair brand. Made with AI.','AI character video','burgundy',1,'#ff8fb3'],
@@ -198,6 +206,8 @@ const A=[
  ["Morning SPF routine","A longer sample ad featuring the Beauty of Joseon Dayscreen. Concept work, not sponsored. Made with AI.",'AI character video','spf',1,'#ff8fb3'],
  ["Blue flower nail set","A hands-only nail video with a mirror flip, based on a real nail set. Concept work, not sponsored. Made with AI.",'AI UGC video','nails',1,'#fff']]},
 {id:'fashion',name:"Fashion",wall:'#ff8fb3',say:'Try-ons, outfit checks and cozy shoes.',items:[
+ ['One jumpsuit, three ways','That is me, JaJa! Three prints, one hallway and a quick outfit switch. An AI video of me, ready for your fashion brand.','AI UGC video','jumpsuits',1,'#ffd964'],
+ ['Pink varsity groove','That is me, JaJa! A little dance to show off a jacket and sneakers. An AI video of me, ready for your fashion brand.','AI UGC video','varsity',1,'#fff'],
  ['Green velvet try-on','Holiday party styling that shows how Nia can model your collection. Made with AI.','AI character video','tryon',1,'#fff'],
  ['New Year sequins','A gold party look that shows how Nia can model your pieces. Made with AI.','AI character video','sequin',1,'#ffd964'],
  ['Cream outfit check','Everyday styling that shows how Nia can model a full look. Made with AI.','AI character video','outfitcheck',1,'#fff'],
@@ -227,11 +237,6 @@ const A=[
  ['Fluffy blanket season','A cozy ad for blankets, slippers and mugs. Made with AI.','AI character video','cozy',1,'#ff8fb3'],
  ["New Year's Eve confetti",'Party supplies in action, ready for your event or decor brand. Made with AI.','AI character video','popper',1,'#fff'],
  ["Turn off the big light","A cozy hosting ad for candles, flowers and throws. Made with AI.",'AI character video','candles',1,'#ff8fb3']]},
-{id:'love',name:"Valentine's shop",wall:'#ffd3df',say:'Launching something for February? Picture it here.',items:[
- ['Date night in red','A Valentine try-on for fashion and accessory brands. Made with AI.','AI character video','vdate',1,'#ff8fb3'],
- ['The heart necklace reveal','A Valentine gift unboxing for jewelry and gift brands. Sample ad made with AI.','AI character video','vunbox',1,'#fff'],
- ['Gifts she will actually use','A Valentine gift guide with room for your product. Made with AI.','AI character video','vgifts',1,'#ff8fb3'],
- ["Dinner in velvet","A Valentine dinner look for dress and gift brands. Made with AI.",'AI character video','velvet',1,'#ff8fb3']]},
 {id:'custom',name:"Characters and brand worlds",wall:'#ff8fb3',say:'Custom characters, sets and packaging, made for one brand.',items:[
  ['Nia says hello','The welcome call from the front of the shop. Made with AI.','AI character video','welcome',1,'#fff'],
  ['How to work with me','Nia walks you through a collab. Made with AI.','AI character video','howto',1,'#ffd964'],
@@ -253,19 +258,19 @@ const A=[
  ['Midnight Chrome carousel','A sleek eight-page Canva carousel template.','Digital product design','tchrome',1,'#fff7ec',ET],
  ['Guided workbook','A soft, printable journal and goal-setting page set.','Digital product design','workbook',0,'#fff'],
  ['Got nothing to post?','A promo for my own Canva carousel templates. Made with AI.','AI character video','templates',1,'#ff8fb3',ET]]}];
-const P=[{app:'Beauty',ic:'cam',c:'#ffd964',go:['0,4', '0,5', '0,6', '1,0', '1,1', '1,2', '1,3', '1,5', '0,0', '0,1']},
-{app:'Style',ic:'bag',c:'#ff6a98',go:['2,5', '2,6', '2,7', '2,0', '2,1', '2,2', '3,4', '3,0', '3,1', '3,2', '2,3']},
-{app:'AI magic',ic:'star',c:'#c8103e',go:['6,2', '2,4', '6,3', '6,4', '6,5', '6,6', '4,3', '6,7']},
+const P=[{app:'Beauty',ic:'cam',c:'#ffd964',go:['1,4', '1,5', '1,6', '2,0', '2,1', '2,2', '2,3', '2,5', '1,0', '1,1']},
+{app:'Style',ic:'bag',c:'#ff6a98',go:['0,0', '3,0', '3,1', '3,7', '3,8', '3,9', '3,2', '3,3', '3,4', '4,4', '4,0', '4,1', '4,2', '3,5']},
+{app:'AI magic',ic:'star',c:'#c8103e',go:['6,2', '3,6', '6,3', '6,4', '6,5', '6,6', '5,3', '6,7']},
 {app:'My picks',ic:'heart',c:'#4b0b22',go:['7,0', '7,1', '7,2', '7,3', '7,4', '7,5']}];
 const cap=new Set(['lipoil','spf','hbob','hbraids','hcopper','jacket','glamknit','wrapdress','bomber','candles','boots','heels','velvet','hoops','lblue','lpink','lcamel','silver','cozy','bag', 'jwpei', 'gloss', 'ugg', 'fossil', 'skin', 'fryer', 'templates', 'howto', 'welcome', 'layered', 'burgundy', 'hair', 'tryon', 'sequin', 'outfitcheck', 'vdate', 'vunbox', 'vgifts', 'serum', 'brush', 'perfume', 'morning']);
-const real=new Set(['gloss','skin','lipoil','spf','ugg','bag','jwpei','fossil','hunbox','nails']),smp=i=>real.has(i[3])?'<span class="smp">Sample ad</span>':'';
+const real=new Set(['gloss','skin','lipoil','spf','ugg','bag','jwpei','fossil','hunbox','nails','vgiftset']),smp=i=>real.has(i[3])?'<span class="smp">Sample ad</span>':'';
 const V=[['AI UGC video','Unboxings, try-ons, hair, beauty and product demos'],['AI character video','Meet Nia, or a character for your brand'],['AI product images','Packaging, product and lifestyle shots'],['Affiliate campaign','Pins, picks and gift guides'],['Digital product design','Templates, workbooks and guides']];
 const isPic=i=>typeof i[3]=='string';
 const art=i=>`<div class="art" style="--b:${i[5]}">${isPic(i)?`<img src="m/${i[3]}.jpg" alt="" loading="lazy">`:svg(i[4])}</div>`;
 const card=(i,n,k)=>`<button class="item" data-i="${n},${k}"><div class="box" style="--b:${i[5]}">${art(i)}${isPic(i)&&i[4]?'<span class="tag">Play</span>':''}${smp(i)}</div><strong style="order:2">${i[0]}</strong></button>`;
 $('apps').innerHTML=P.map((a,n)=>`<button class="app" data-app="${n}"><i style="--c:${a.c}">${svg(a.ic)}</i>${a.app}</button>`).join('');
 $('aisles').innerHTML=A.map((a,n)=>`<section class="aisle" id="${a.id}" style="background:${a.wall}"><div class="sign"><div class="hang"><span>Aisle ${n+1}</span><h2>${a.name}</h2></div><p>${a.say}</p></div>${a.id=='picks'?'<p class="earn"><b>I earn a commission</b> when you buy through my Amazon and Walmart links. The brands in these pins are not sponsoring me unless I say so.</p>':''}<div class="shelf">${a.items.map((i,k)=>`${card(i,n,k)}`).join('')}</div>${a.id=='picks'?'<div class="camp"><p><b>Creator campaigns I\'ve made content for:</b> Florielle, Trinckle, Litfun, ROLOSI, M&amp;SENSE and ANRABESS.</p></div>':'<div style="height:64px"></div>'}</section>`).join('');
-$('best').innerHTML=['1,0','0,3','2,5','3,0','5,1','7,0'].map(g=>{const [n,k]=g.split(',');return card(A[n].items[k],n,k)}).join('');
+$('best').innerHTML=['3,0','0,0','2,0','1,3','4,0','7,0'].map(g=>{const [n,k]=g.split(',');return card(A[n].items[k],n,k)}).join('');
 document.querySelectorAll('.shelf').forEach(s=>{const d=document.createElement('div');d.className='arr';d.innerHTML='<button aria-label="See earlier items">\u2190</button><button aria-label="See more items">\u2192</button>';s.parentNode.querySelector('.sign').append(d);
 const [l,g]=d.children,up=()=>{const m=s.scrollWidth-s.clientWidth;d.hidden=m<8;l.disabled=s.scrollLeft<8;g.disabled=s.scrollLeft>m-8},go=x=>s.scrollBy({left:x*s.clientWidth*.6,behavior:'smooth'});
 l.onclick=()=>go(-1);g.onclick=()=>go(1);s.addEventListener('scroll',up,{passive:true});new ResizeObserver(up).observe(s);up()});
